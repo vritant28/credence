@@ -1,0 +1,5 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@layer base{body{@apply bg-paper font-body text-ink antialiased}h1,h2,h3{@apply font-display tracking-tight}section{@apply scroll-mt-16 px-5 py-20}:focus-visible{@apply outline outline-2 outline-offset-2 outline-iris}}
+@layer components{.wrap{@apply mx-auto max-w-6xl}.h2{@apply text-3xl font-semibold md:text-5xl}.btn{@apply inline-block rounded-full px-6 py-3 font-semibold transition hover:-translate-y-0.5}.card{@apply rounded-3xl bg-white p-7 ring-1 ring-ink/10}.glass{@apply rounded-2xl bg-white/10 p-4 ring-1 ring-white/15 backdrop-blur}}

@@ -12,7 +12,7 @@ export function Dashboard() {
       <div className="glass"><p className="text-sm text-white/70">Where March’s ₹55,000 went</p>
         <svg viewBox="0 0 360 270" className="mt-2 w-full" role="img" aria-label={"Sample money flow: " + flows.map(([n, v]) => `${n} ${rupees(v)}`).join(", ")}>
           {flows.map(([n, v, c], k) => { const h = v / 250, a = from + h / 2, b = to + h / 2; from += h; to += h + 8;
-            return <g key={n}><motion.path d={`M8 ${a} C110 ${a} 130 ${b} 236 ${b}`} fill="none" stroke={c} strokeWidth={h} opacity={0.85} initial={still ? false : { pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: 1, delay: k * 0.12 }} />
+return <g key={n}><motion.path d={`M8 ${a} C110 ${a} 130 ${b} 236 ${b}`} fill="none" stroke={c} strokeWidth={h} initial={still ? false : { opacity: 0 }} animate={{ opacity: 0.85 }} transition={{ duration: 1, delay: k * 0.12 }} />
               <text x={244} y={b + 4} fill="#fff" fontSize={11}>{n} {rupees(v)}</text></g>; })}
         </svg></div>
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">

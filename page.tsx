@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { Wallet, Target, Bot, PiggyBank, ArrowRight, Sparkles } from "lucide-react";
-import { Nav, Footer } from "../components/Chrome";
-import { Dashboard, Chat } from "../components/Demo";
-import { Waitlist, NotifyButton } from "../components/Waitlist";
+import { Nav, Footer } from "./components/Chrome";
+import { Dashboard, Chat } from "./components/Demo";
+import { Waitlist, NotifyButton } from "./components/Waitlist";
 
 const features = [
   [

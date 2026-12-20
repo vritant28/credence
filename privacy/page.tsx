@@ -1,0 +1,2 @@
+import { Legal } from "../../components/Legal";
+export default function P() { return <Legal title="Privacy Policy" items={["The waitlist form collects your name, email address, interest in investing updates and the time you signed up.","We use these only to contact you about Credence. We do not sell them.","The site loads fonts from Google Fonts, which receives your IP address.","You can ask us to show, correct or delete your details through our contact channel."]} />; }

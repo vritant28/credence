@@ -20,12 +20,11 @@ export function Waitlist() {
     try {
       const formData = new FormData(form);
 
-      const data = Array.from(formData.entries()).reduce<
-        Record<string, FormDataEntryValue>
-      >((obj, [key, value]) => {
-        obj[key] = value;
-        return obj;
-      }, {});
+      const data = {
+        name: String(formData.get("name") || ""),
+        email: String(formData.get("email") || ""),
+        investing: formData.get("investing") === "on",
+      };
 
       const r = await fetch("/api/waitlist", {
         method: "POST",
@@ -40,7 +39,7 @@ export function Waitlist() {
       setState({
         busy: false,
         ok: r.ok,
-        msg: d.message,
+        msg: d.message || (r.ok ? "Successfully joined!" : "Something went wrong."),
       });
 
       if (r.ok) form.reset();
